@@ -149,26 +149,33 @@ body {
 }
 
 /* ===== BOOK ===== */
+.book-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.2s;
+  -webkit-tap-highlight-color: transparent;
+}
+.book-card-link:active {
+  transform: scale(0.98);
+}
+
 .book-card {
   background: rgba(255,255,255,0.04);
   border: 1px solid rgba(255,255,255,0.06);
   border-radius: 16px;
-  padding: 24px;
+  padding: 20px;
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 18px;
 }
 
-.book-icon {
-  width: 60px;
-  height: 72px;
-  background: linear-gradient(135deg, #c9a84c, #8b6914);
+.book-cover {
+  width: 80px;
+  height: auto;
   border-radius: 6px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 28px;
   flex-shrink: 0;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
 }
 
 .book-info h3 {
@@ -181,6 +188,13 @@ body {
 .book-info p {
   font-size: 13px;
   color: #888;
+}
+
+.book-buy {
+  font-size: 12px;
+  color: #c9a84c;
+  margin-top: 8px;
+  letter-spacing: 1px;
 }
 
 /* ===== PLATFORMS ===== */
@@ -354,13 +368,16 @@ body {
 <!-- ===== BOOK ===== -->
 <div class="section">
   <div class="section-title">📚 作品</div>
-  <div class="book-card">
-    <div class="book-icon">💰</div>
-    <div class="book-info">
-      <h3>我们的钱都去哪了</h3>
-      <p>颜飞 著 · 上海交通大学出版社</p>
+  <a class="book-card-link" href="https://product.dangdang.com/11882820223.html" target="_blank" rel="noopener">
+    <div class="book-card">
+      <img class="book-cover" src="book-cover.jpg" alt="我们的钱都去哪了" loading="lazy">
+      <div class="book-info">
+        <h3>我们的钱都去哪了</h3>
+        <p>颜飞 著 · 上海交通大学出版社</p>
+        <div class="book-buy">📦 点击购买 →</div>
+      </div>
     </div>
-  </div>
+  </a>
 </div>
 
 <!-- ===== PLATFORMS ===== -->
