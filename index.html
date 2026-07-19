@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<title>财经飞说不可 | 颜飞</title>
+
+<!-- OG标签 - 微信卡片预览 -->
+<meta property="og:title" content="财经飞说不可 | 颜飞">
+<meta property="og:description" content="财经媒体人/作家，著有《我们的钱都去哪了》。喜马拉雅播客61万粉丝博主。公众号/抖音/B站同名。">
+<meta property="og:image" content="https://yanfei.fans/avatar.jpg">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://yanfei.fans">
+
+<!-- 微信/QQ 卡片 -->
+<meta name="description" content="财经媒体人/作家，著有《我们的钱都去哪了》。喜马拉雅播客61万粉丝博主。公众号/抖音/B站同名。">
+<meta itemprop="name" content="财经飞说不可 | 颜飞">
+<meta itemprop="description" content="财经媒体人/作家，著有《我们的钱都去哪了》。喜马拉雅播客61万粉丝博主。">
+<meta itemprop="image" content="https://yanfei.fans/avatar.jpg">
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Helvetica Neue", sans-serif;
+  background: #0a0a0a;
+  color: #e8e8e8;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  background: linear-gradient(160deg, #0f0f0f 0%, #1a1a2e 40%, #16213e 70%, #0f3460 100%);
+  padding: 60px 24px 48px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 30% 40%, rgba(201,168,76,0.06) 0%, transparent 50%),
+              radial-gradient(circle at 70% 60%, rgba(201,168,76,0.04) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.avatar-wrap {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(135deg, #c9a84c, #8b6914);
+  box-shadow: 0 8px 32px rgba(201,168,76,0.2);
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+  border: 2px solid #0a0a0a;
+}
+
+.name {
+  font-size: 28px;
+  font-weight: 700;
+  color: #f0f0f0;
+  letter-spacing: 2px;
+  margin-bottom: 4px;
+}
+
+.subname {
+  font-size: 16px;
+  color: #c9a84c;
+  letter-spacing: 4px;
+  font-weight: 400;
+  margin-bottom: 16px;
+}
+
+.tags {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 4px 14px;
+  border: 1px solid rgba(201,168,76,0.3);
+  border-radius: 20px;
+  font-size: 12px;
+  color: #c9a84c;
+  letter-spacing: 1px;
+}
+
+/* ===== SECTION ===== */
+.section {
+  padding: 32px 24px;
+}
+
+.section-title {
+  font-size: 14px;
+  color: #c9a84c;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(201,168,76,0.3), transparent);
+}
+
+/* ===== INTRO ===== */
+.intro-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px;
+  padding: 24px;
+  line-height: 1.9;
+  font-size: 15px;
+  color: #c8c8c8;
+}
+
+.intro-card em {
+  color: #c9a84c;
+  font-style: normal;
+  font-weight: 500;
+}
+
+/* ===== BOOK ===== */
+.book-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.book-icon {
+  width: 60px;
+  height: 72px;
+  background: linear-gradient(135deg, #c9a84c, #8b6914);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.book-info h3 {
+  font-size: 17px;
+  color: #f0f0f0;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.book-info p {
+  font-size: 13px;
+  color: #888;
+}
+
+/* ===== PLATFORMS ===== */
+.platform-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.platform-btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 14px;
+  text-decoration: none;
+  color: #e8e8e8;
+  transition: all 0.2s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.platform-btn:active {
+  background: rgba(255,255,255,0.08);
+  transform: scale(0.98);
+}
+
+.platform-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.platform-info {
+  flex: 1;
+}
+
+.platform-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #f0f0f0;
+}
+
+.platform-desc {
+  font-size: 12px;
+  color: #888;
+  margin-top: 1px;
+}
+
+.platform-arrow {
+  color: #555;
+  font-size: 14px;
+}
+
+/* 各平台配色 */
+.icon-ximalaya {
+  background: linear-gradient(135deg, #f4722b, #e65c00);
+  color: #fff;
+}
+.icon-wechat {
+  background: linear-gradient(135deg, #07c160, #06ad56);
+  color: #fff;
+}
+.icon-douyin {
+  background: linear-gradient(135deg, #000, #333);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.icon-douyin::before {
+  content: '🎵';
+  font-size: 22px;
+}
+.icon-ximalaya::before { content: '📻'; font-size: 22px; }
+.icon-wechat::before { content: '💬'; font-size: 22px; }
+
+/* ===== QR CODE ===== */
+.qr-section {
+  text-align: center;
+  padding: 24px;
+}
+
+.qr-box {
+  display: inline-block;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.qr-box img {
+  width: 180px;
+  height: 180px;
+  display: block;
+  border-radius: 8px;
+}
+
+.qr-label {
+  font-size: 13px;
+  color: #888;
+  margin-top: 12px;
+  letter-spacing: 1px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  padding: 32px 24px;
+  text-align: center;
+  color: #444;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.footer span {
+  color: #666;
+}
+
+/* ===== DECORATION ===== */
+.deco-line {
+  width: 40px;
+  height: 2px;
+  background: linear-gradient(90deg, #c9a84c, transparent);
+  margin: 0 auto 12px;
+  border-radius: 1px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 480px) {
+  .hero { padding: 80px 40px 56px; }
+  .section { padding: 40px; max-width: 520px; margin: 0 auto; }
+  .qr-section { max-width: 520px; margin: 0 auto; }
+  .footer { max-width: 520px; margin: 0 auto; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="avatar-wrap">
+      <img class="avatar" src="avatar.jpg" alt="颜飞">
+    </div>
+    <div class="name">颜 飞</div>
+    <div class="subname">财经飞说不可</div>
+    <div class="tags">
+      <span class="tag">📖 作家</span>
+      <span class="tag">📻 播客主</span>
+      <span class="tag">📺 财经媒体人</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== INTRO ===== -->
+<div class="section">
+  <div class="section-title">📝 个人介绍</div>
+  <div class="intro-card">
+    财经媒体人 / 作家，著有《<em>我们的钱都去哪了</em>》。<br>
+    喜马拉雅播客《财经飞说不可》<em>61万</em>粉丝博主。<br>
+    公众号 / 抖音 / B站 同名「财经飞说不可」。<br>
+    小宇宙长播客《和钱坦诚相见》。
+  </div>
+</div>
+
+<!-- ===== BOOK ===== -->
+<div class="section">
+  <div class="section-title">📚 作品</div>
+  <div class="book-card">
+    <div class="book-icon">💰</div>
+    <div class="book-info">
+      <h3>我们的钱都去哪了</h3>
+      <p>颜飞 著 · 上海交通大学出版社</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PLATFORMS ===== -->
+<div class="section">
+  <div class="section-title">📡 关注我</div>
+  <div class="platform-grid">
+
+    <!-- 喜马拉雅 -->
+    <a class="platform-btn" href="https://www.ximalaya.com/zhubo/27553887" target="_blank" rel="noopener">
+      <div class="platform-icon icon-ximalaya">🎧</div>
+      <div class="platform-info">
+        <div class="platform-name">喜马拉雅</div>
+        <div class="platform-desc">《财经飞说不可》· 61万粉丝</div>
+      </div>
+      <div class="platform-arrow">→</div>
+    </a>
+
+    <!-- 微信公众号 -->
+    <a class="platform-btn" href="https://mp.weixin.qq.com/s/ZK_c02n6axTbahxEkurI0w" target="_blank" rel="noopener">
+      <div class="platform-icon icon-wechat">💬</div>
+      <div class="platform-info">
+        <div class="platform-name">微信公众号</div>
+        <div class="platform-desc">财经飞说不可 · 同名可搜</div>
+      </div>
+      <div class="platform-arrow">→</div>
+    </a>
+
+    <!-- 抖音 -->
+    <a class="platform-btn" href="https://www.douyin.com/user/MS4wLjABAAAAXDXJYemLXi187x6wtvJWTmz5cyka-sQdmRTemKa8Ruk" target="_blank" rel="noopener">
+      <div class="platform-icon icon-douyin">🎵</div>
+      <div class="platform-info">
+        <div class="platform-name">抖音</div>
+        <div class="platform-desc">财经飞说不可 · 点击跳转</div>
+      </div>
+      <div class="platform-arrow">→</div>
+    </a>
+
+
+
+<!-- ===== FOOTER ===== -->
+<div class="footer">
+  <div class="deco-line"></div>
+  <span>财经飞说不可 · 和钱坦诚相见</span>
+</div>
+
+</body>
+</html>
